@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it using this metadata and the commit used."
+title: "ExactKCut: the query complexity of exact minimum k-cut in Lean"
+type: software
+authors:
+  - family-names: Lee
+    given-names: Troy
+    orcid: "https://orcid.org/0000-0001-6912-2338"
+    affiliation: "University of Technology Sydney"
+license: Apache-2.0
+repository-code: "https://github.com/troyjlee/exact-k-cut"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalized mathematics
+  - query complexity
+  - minimum k-cut
+  - cut queries
+  - quantum query complexity
+  - adversary bound
+abstract: >-
+  A machine-checked Lean 4 formalization, over Mathlib, of the results of the
+  paper "Query Complexity of Exact Minimum k-Cut". With cut queries, a
+  randomized algorithm finds an exact minimum 3-cut of a simple graph with n
+  vertices in O(n polylog n) queries, and for every fixed k >= 4 an exact
+  minimum k-cut takes Theta(n^2/log n) queries, for deterministic and
+  randomized algorithms. In the quantum adjacency-array model, an exact
+  minimum 3-cut of a graph with m edges and given degrees takes
+  O(sqrt(mn) polylog n) queries, with a lower bound of Omega(n^(3/2)) on dense
+  graphs. For weighted graphs, deterministic algorithms need quadratically
+  many cut queries.

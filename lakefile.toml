@@ -1,0 +1,33 @@
+name = "ExactKCut"
+version = "0.0.1"
+description = "Lean formalization of the paper 'Query Complexity of Exact Minimum k-Cut'"
+defaultTargets = ["ExactKCut"]
+
+# Both libraries use Lean 4.35.0-rc2 and Mathlib 065356127b1d.
+
+# Cut queries: decision trees, cut sparsifier, spanning forests, reconstruction. Release 0.6.0
+# plus one commit that changes only documentation and the pin of QuantumQueryComplexity. It brings
+# in CommunicationComplexity v0.1.0 (randomized disjointness).
+[[require]]
+name = "CutQueryComplexity"
+git = "https://github.com/troyjlee/cut-query-complexity"
+rev = "93a3587f5d0e372034238da4b4b18799297627d1"
+
+# Adjacency arrays: quantum cut sparsifier, sparse recovery, counting lower bound.
+# Only the MinimumCut target is used.
+[[require]]
+name = "QuantumQueryProblems"
+git = "https://github.com/troyjlee/quantum-query-problems"
+rev = "e7ce999687f2be27e1f3d7e5f6dd4d6f55659702"
+
+# The two libraries pin different commits of this one. The root's choice wins.
+[[require]]
+name = "QuantumQueryComplexity"
+git = "https://github.com/troyjlee/quantum-query-complexity"
+rev = "v0.3.0"
+
+[[lean_lib]]
+name = "ExactKCut"
+
+[lean_lib.leanOptions]
+autoImplicit = false
